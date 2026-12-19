@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="課程封面待提供">
+  <rect width="800" height="500" fill="#E6EBF3"/>
+  <g fill="none" stroke="#142C4C" stroke-opacity="0.35" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="300" y="150" width="200" height="140" rx="12"/><circle cx="350" cy="195" r="16"/><path d="M310 280 L 380 220 L 430 260 L 460 235 L 495 270"/>
+  </g>
+  <text x="400" y="350" text-anchor="middle" fill="#263244" fill-opacity="0.7" font-size="28" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif">封面待提供</text>
+</svg>

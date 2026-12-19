@@ -1,0 +1,11 @@
+# 內部草稿與私密資料不得進入公開儲存庫
+*.drafts.json
+data/private/
+*.local.json
+.env*
+
+# 系統檔
+.DS_Store
+Thumbs.db
+node_modules/
+_site/

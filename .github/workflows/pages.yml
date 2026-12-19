@@ -1,0 +1,58 @@
+# 部署到 GitHub Pages：先執行單元測試與資料驗證，再發布「排除管理預覽與測試」的靜態網站。
+# 啟用方式：GitHub 儲存庫 Settings → Pages → Build and deployment → Source 選「GitHub Actions」。
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: 單元測試
+        run: node tests/run-node.mjs
+
+      - name: 資料驗證
+        run: node tests/validate-data.mjs
+
+      - name: 組裝公開網站（排除管理預覽、測試、規格與草稿）
+        run: |
+          mkdir -p _site
+          cp index.html teachers.html teacher.html courses.html course.html search.html cart.html honors.html faq.html _site/
+          cp -r assets data _site/
+          rm -f _site/assets/js/admin.js
+          rm -f _site/data/*.drafts.json
+          touch _site/.nojekyll
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

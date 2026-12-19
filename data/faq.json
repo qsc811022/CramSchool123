@@ -1,0 +1,83 @@
+[
+  {
+    "id": "choose-how",
+    "category": "如何選課",
+    "question": "我應該從哪裡開始選課？",
+    "answer": "可以到「所有商品」依年級、科目與考試類型篩選，也能用頁面上方的搜尋欄輸入課程、科目或老師名稱。每個商品頁都會列出適合對象、課程大綱與教材資訊（若業主尚未提供，頁面會標示「待提供」）。",
+    "pending": false,
+    "sortOrder": 10,
+    "published": true
+  },
+  {
+    "id": "choose-grade",
+    "category": "如何選課",
+    "question": "高二為什麼目前沒有課程？",
+    "answer": "高二課程將依實際開課科目陸續新增，網站不會預先列出尚未開設的課程。",
+    "pending": false,
+    "sortOrder": 20,
+    "published": true
+  },
+  {
+    "id": "trial-how",
+    "category": "試聽方式",
+    "question": "可以先試聽再決定嗎？",
+    "answer": "有提供試聽的課程，會在商品頁與老師介紹頁顯示「免費試聽」按鈕；沒有顯示按鈕代表該課程目前尚未開放試聽。試聽的實際形式與時間待業主確認。",
+    "pending": true,
+    "sortOrder": 10,
+    "published": true
+  },
+  {
+    "id": "material-shipping",
+    "category": "教材配送",
+    "question": "紙本講義如何配送？",
+    "answer": "配送方式、運費與寄送時間待確認，確定後會公告於此。",
+    "pending": true,
+    "sortOrder": 10,
+    "published": true
+  },
+  {
+    "id": "access-period",
+    "category": "觀看期限",
+    "question": "影音課程可以觀看多久？",
+    "answer": "觀看期限以各商品頁標示為準；尚未標示的課程，期限待確認。",
+    "pending": true,
+    "sortOrder": 10,
+    "published": true
+  },
+  {
+    "id": "payment-methods",
+    "category": "付款方式",
+    "question": "可以在網站上直接付款嗎？",
+    "answer": "目前不行。本網站只提供課程資訊與外部報名入口，不處理線上付款。購物袋只是方便整理想詢問的課程，不代表已完成購買。實際付款方式待確認。",
+    "pending": true,
+    "sortOrder": 10,
+    "published": true
+  },
+  {
+    "id": "refund-policy",
+    "category": "退費規則",
+    "question": "退費規則是什麼？",
+    "answer": "退費規則待確認，正式政策公告前，網站不提供任何退費承諾。報名前請向官方客服確認。",
+    "pending": true,
+    "sortOrder": 10,
+    "published": true
+  },
+  {
+    "id": "contact-service",
+    "category": "聯絡客服",
+    "question": "要怎麼聯絡客服？",
+    "answer": "官方聯絡方式公布後，會顯示在網站頁尾與本頁下方。目前官方社群與客服管道待業主提供。",
+    "pending": true,
+    "sortOrder": 10,
+    "published": true
+  },
+  {
+    "id": "privacy",
+    "category": "聯絡客服",
+    "question": "網站會收集我的個人資料嗎？",
+    "answer": "不會。本網站不提供會員登入，也不收集姓名、電話或成績。購物袋只在你的瀏覽器裡保存商品編號與數量。",
+    "pending": false,
+    "sortOrder": 20,
+    "published": true
+  }
+]

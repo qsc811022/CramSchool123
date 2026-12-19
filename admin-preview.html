@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>商品管理預覽（本機工具）｜蕭愷物理</title>
+  <meta name="description" content="本機商品資料維護工具：新增、編輯、刪除、排序與 JSON 匯入匯出。">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#142C4C">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:site_name" content="蕭愷物理">
+  <meta property="og:title" content="商品管理預覽（本機工具）｜蕭愷物理">
+  <meta property="og:description" content="本機商品資料維護工具：新增、編輯、刪除、排序與 JSON 匯入匯出。">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <script type="module" src="assets/js/app.js"></script>
+</head>
+<body data-page="admin">
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <div id="site-header"></div>
+  <main id="main" tabindex="-1">
+    <section class="page-hero">
+      <div class="container">
+        <h1>商品管理預覽（本機工具）</h1>
+        <p>新增、編輯、刪除、排序商品，選擇封面預覽，並匯入／匯出 JSON。完成後由維護者將匯出的 JSON 與圖片提交至 GitHub。</p>
+      </div>
+    </section>
+    <div class="container">
+      <div class="notice notice--danger admin-warning" role="note">
+        <p><strong>這不是安全後台。</strong>本工具只在你的瀏覽器中運作，無法直接修改 GitHub Pages 上的檔案；請勿輸入任何 Token、密碼、付款金鑰或學生個資。公開部署時建議排除本頁（README 已提供設定）。</p>
+      </div>
+      <div class="admin-toolbar" id="admin-toolbar" role="toolbar" aria-label="資料操作"></div>
+      <div id="admin-messages"></div>
+      <div class="admin-layout">
+        <section aria-label="商品清單">
+          <div id="admin-table"></div>
+          <div id="admin-preview" style="margin-top:24px"></div>
+        </section>
+        <section id="admin-form" aria-label="商品編輯"></section>
+      </div>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <noscript><p class="container notice">本網站需要啟用 JavaScript 才能載入課程與師資資料。</p></noscript>
+</body>
+</html>

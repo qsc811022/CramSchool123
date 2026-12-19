@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="教師照片待提供（示意圖）">
+  <rect width="400" height="400" fill="#E6EBF3"/>
+  <circle cx="200" cy="160" r="72" fill="#142C4C" fill-opacity="0.22"/>
+  <path d="M70 380 C 80 280, 320 280, 330 380 Z" fill="#142C4C" fill-opacity="0.22"/>
+  <text x="200" y="372" text-anchor="middle" fill="#263244" fill-opacity="0.75" font-size="24" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif">照片待提供</text>
+</svg>

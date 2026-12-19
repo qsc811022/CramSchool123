@@ -1,0 +1,47 @@
+{
+  "brandName": "蕭愷物理",
+  "tagline": "從基礎到大考，找到適合你的學習路線",
+  "description": "蕭愷物理為高中生與家長整理高一到高三的課程資訊，提供分年級、分科目的選課入口與試聽資訊。",
+  "logo": null,
+  "previewMode": true,
+  "previewNotice": "展示版本：師資姓名、課程內容與價格尚待業主確認，本站目前不提供正式販售。",
+  "trialUrl": null,
+  "socialLinks": {
+    "line": null,
+    "instagram": null,
+    "youtube": null
+  },
+  "contact": {
+    "email": null,
+    "phone": null,
+    "address": null,
+    "serviceHours": null,
+    "consultUrl": null,
+    "registerUrl": null
+  },
+  "legalInfo": {
+    "companyName": null,
+    "copyright": "© 2026 蕭愷物理",
+    "notice": "本網站為課程資訊展示與外部報名導流，不提供線上付款、會員登入或付費影片播放。"
+  },
+  "resources": [
+    {
+      "id": "exam-solutions",
+      "title": "考試解題影片",
+      "description": "學測、分科測驗試題解析影片，上線後將於此處提供連結。",
+      "url": null
+    },
+    {
+      "id": "study-group",
+      "title": "學習社群",
+      "description": "提供課程公告與學習資源分享的官方社群，開放後將於此處提供加入連結。",
+      "url": null
+    },
+    {
+      "id": "trial-guide",
+      "title": "試聽說明",
+      "description": "了解各課程是否提供試聽，以及試聽前可以先準備什麼。",
+      "url": "faq.html#faq-trial-how"
+    }
+  ]
+}

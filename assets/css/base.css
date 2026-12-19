@@ -1,0 +1,150 @@
+/* ==========================================================
+   蕭愷物理 — base.css
+   設計變數、重設、字體排印與無障礙基礎樣式（Mobile First）
+   ========================================================== */
+
+:root {
+  --color-navy: #142c4c;
+  --color-navy-700: #1d3a63;
+  --color-navy-050: #e6ebf3;
+  --color-yellow: #f4b942;
+  --color-yellow-100: #fdf1d6;
+  --color-bg: #f8f9fc;
+  --color-surface: #ffffff;
+  --color-text: #263244;
+  --color-muted: #566176;
+  --color-border: #d7dde8;
+  --color-success: #1f6f43;
+  --color-success-bg: #e5f4eb;
+  --color-danger: #a12a2a;
+  --color-danger-bg: #fbeaea;
+  --color-warning-bg: #fdf1d6;
+
+  --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Heiti TC", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --content-width: 1200px;
+  --gutter: 16px;
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+  --shadow-sm: 0 1px 2px rgba(20, 44, 76, 0.06), 0 1px 3px rgba(20, 44, 76, 0.08);
+  --shadow: 0 4px 16px rgba(20, 44, 76, 0.1);
+  --focus-ring: 0 0 0 3px #ffffff, 0 0 0 6px #1d5fbf;
+
+  --header-bar-height: 56px;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@media (min-width: 768px) {
+  :root { --gutter: 24px; }
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-padding-top: 140px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--color-text);
+  background: var(--color-bg);
+  overflow-x: hidden;
+}
+
+body.no-scroll { overflow: hidden; }
+
+main { flex: 1 0 auto; }
+
+img, svg { display: block; max-width: 100%; }
+img { height: auto; }
+
+h1, h2, h3, h4 {
+  margin: 0 0 0.5em;
+  line-height: 1.35;
+  color: var(--color-navy);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+h1 { font-size: clamp(1.6rem, 1.2rem + 2vw, 2.5rem); }
+h2 { font-size: clamp(1.35rem, 1.1rem + 1.2vw, 1.875rem); }
+h3 { font-size: 1.125rem; }
+
+p { margin: 0 0 1em; overflow-wrap: anywhere; }
+
+a {
+  color: var(--color-navy-700);
+  text-underline-offset: 3px;
+}
+a:hover { color: var(--color-navy); }
+
+ul, ol { margin: 0 0 1em; padding-left: 1.4em; }
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+
+:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+  border-radius: 4px;
+}
+
+/* 無障礙輔助 */
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: 8px;
+  top: -100px;
+  z-index: 1000;
+  padding: 10px 16px;
+  background: var(--color-yellow);
+  color: var(--color-navy);
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+}
+.skip-link:focus { top: 8px; }
+
+[hidden] { display: none !important; }
+
+.muted { color: var(--color-muted); }
+.text-center { text-align: center; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
