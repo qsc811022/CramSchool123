@@ -1,11 +1,11 @@
 [
   {
     "id": "xiao-kai",
-    "name": "蕭愷",
+    "name": "蕭鎧",
     "nameConfirmed": false,
-    "subjects": ["physics"],
-    "photo": null,
-    "bio": "物理科教師。正式簡介待業主提供。",
+    "subjects": ["physics", "earth"],
+    "photo": "assets/images/teachers/xiao-kai.jpg",
+    "bio": "物理、地球科學教師。正式簡介待業主提供。",
     "highlights": [],
     "education": [],
     "experience": [],
@@ -24,7 +24,7 @@
     "education": [],
     "experience": [],
     "trialUrl": null,
-    "published": true,
+    "published": false,
     "sortOrder": 20
   },
   {

@@ -84,7 +84,7 @@ const asArray = (data, key) => {
 export async function getSite() {
   const site = await loadJSON('site');
   if (!site || typeof site !== 'object') throw new DataLoadError('site.json 格式錯誤');
-  return { ...site, brandName: '蕭愷物理' }; // 品牌名稱固定
+  return { ...site, brandName: '蕭鎧物理x蕭騏地科' }; // 品牌名稱固定
 }
 
 /**

@@ -1,41 +1,47 @@
 {
-  "brandName": "蕭愷物理",
+  "brandName": "蕭鎧物理x蕭騏地科",
   "tagline": "從基礎到大考，找到適合你的學習路線",
-  "description": "蕭愷物理為高中生與家長整理高一到高三的課程資訊，提供分年級、分科目的選課入口與試聽資訊。",
+  "description": "蕭鎧物理x蕭騏地科為高中生與家長整理高一到高三的課程資訊，提供分年級、分科目的選課入口與試聽資訊。",
   "logo": null,
   "previewMode": true,
   "previewNotice": "展示版本：師資姓名、課程內容與價格尚待業主確認，本站目前不提供正式販售。",
   "trialUrl": null,
   "socialLinks": {
-    "line": null,
+    "line": "https://lin.ee/r3sEMR3",
     "instagram": null,
-    "youtube": null
+    "youtube": "https://www.youtube.com/@xiaokai.xiaochi"
   },
   "contact": {
     "email": null,
     "phone": null,
     "address": null,
     "serviceHours": null,
-    "consultUrl": null,
+    "consultUrl": "https://lin.ee/r3sEMR3",
     "registerUrl": null
   },
   "legalInfo": {
     "companyName": null,
-    "copyright": "© 2026 蕭愷物理",
+    "copyright": "© 2026 蕭鎧物理x蕭騏地科",
     "notice": "本網站為課程資訊展示與外部報名導流，不提供線上付款、會員登入或付費影片播放。"
   },
   "resources": [
     {
       "id": "exam-solutions",
-      "title": "考試解題影片",
-      "description": "學測、分科測驗試題解析影片，上線後將於此處提供連結。",
-      "url": null
+      "title": "老師的 YouTube 頻道",
+      "description": "物理、地科觀念講解與考試解題影片，歡迎訂閱。",
+      "url": "https://www.youtube.com/@xiaokai.xiaochi"
     },
     {
       "id": "study-group",
-      "title": "學習社群",
-      "description": "提供課程公告與學習資源分享的官方社群，開放後將於此處提供加入連結。",
-      "url": null
+      "title": "官方 LINE@",
+      "description": "課程公告、報名與諮詢，加入官方 LINE@ 直接詢問老師。",
+      "url": "https://lin.ee/r3sEMR3"
+    },
+    {
+      "id": "course-feedback",
+      "title": "課程回饋單",
+      "description": "上完課後歡迎填寫回饋，幫助我們把課程做得更好。",
+      "url": "https://forms.gle/BjVqytZDquGCUE9W8"
     },
     {
       "id": "trial-guide",

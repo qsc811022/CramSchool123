@@ -156,7 +156,7 @@ export function getParams() {
 }
 
 export function setPageMeta(title, description) {
-  document.title = title ? `${title}｜蕭愷物理` : '蕭愷物理';
+  document.title = title ? `${title}｜蕭鎧物理x蕭騏地科` : '蕭鎧物理x蕭騏地科';
   if (description) {
     const meta = document.querySelector('meta[name="description"]');
     if (meta) meta.setAttribute('content', description);

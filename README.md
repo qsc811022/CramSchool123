@@ -1,4 +1,4 @@
-# 蕭愷物理 — 教育品牌官網暨課程商城
+# 蕭鎧物理x蕭騏地科 — 教育品牌官網暨課程商城
 
 純靜態網站（HTML5、CSS3、原生 JavaScript ES Modules、JSON），部署於 GitHub Pages，不使用後端、資料庫或前端框架。
 依 [spec.md](spec.md) V2 實作。
@@ -58,7 +58,13 @@
 │  │  ├─ teacher-detail.js  教師詳細
 │  │  ├─ cart.js            購物袋模型與 cart.html
 │  │  └─ admin.js           商品管理預覽（只在 admin-preview.html 動態載入）
-│  └─ images/  hero.svg、favicon.svg、placeholder.svg、covers/、teachers/（皆為原創中性插圖）
+│  └─ images/                  所有圖片（擺放規則見下一節）
+│     ├─ favicon.svg  hero.svg  placeholder.svg   全站共用：網站圖示、首頁主視覺、商品預設圖
+│     ├─ covers/                科目預設封面（physics.svg、earth.svg…；商品沒有專屬封面時使用）
+│     ├─ courses/               商品專屬封面與內頁圖（<商品id>-cover.jpg、<商品id>-1.jpg…，需要時建立）
+│     ├─ teachers/              教師照片（<教師id>.jpg，例：xiao-kai.jpg）＋ placeholder.svg 示意圖
+│     ├─ honors/                榮譽榜圖片（需授權，需要時建立）
+│     └─ brand/                 品牌 Logo（業主授權素材，需要時建立）
 ├─ data/  site.json  teachers.json  courses.json  honors.json  faq.json
 ├─ tests/ unit.test.js  run-node.mjs  index.html  validate-data.mjs  e2e-cdp.mjs
 ├─ .github/workflows/pages.yml   GitHub Pages 自動部署（排除管理頁與測試）
@@ -67,6 +73,24 @@
 ```
 
 所有連結與資源皆使用**相對路徑**，可直接部署在 `https://<帳號>.github.io/<儲存庫>/` 子路徑下。
+
+### 圖片擺放規則
+
+圖片一律放在 `assets/images/` 底下對應資料夾，再到 JSON 填入路徑（從專案根目錄算起、不加 `/` 開頭）。**不要放在專案根目錄**，否則部署時不會被複製。
+
+| 用途 | 放這裡 | 檔名規則 | 填到哪裡 | 建議尺寸 |
+| --- | --- | --- | --- | --- |
+| 教師照片 | `assets/images/teachers/` | `<教師id>.jpg`，例：`xiao-kai.jpg` | `teachers.json` → `photo` | 正方形，至少 600×600 |
+| 商品封面 | `assets/images/courses/` | `<商品id>-cover.jpg` | `courses.json` → `cover` | 16:9，至少 1200×675 |
+| 商品內頁縮圖 | `assets/images/courses/` | `<商品id>-1.jpg`、`-2.jpg`… | `courses.json` → `images[]` | 16:9，至少 1200×675 |
+| 科目預設封面 | `assets/images/covers/` | `<科目>.svg` | 程式自動使用 | — |
+| 榮譽榜 | `assets/images/honors/` | `<年度>-<序號>.jpg` | `honors.json` | 需取得授權 |
+| 品牌 Logo | `assets/images/brand/` | `logo.svg` 或 `logo.png` | `site.json` → `logo` | 透明背景，高度至少 72px |
+
+- 格式：照片用 JPG／WebP，Logo、插圖用 SVG／PNG；單張建議 500KB 以內。
+- 檔名只用**小寫英文、數字、連字號**，不要用中文、空白或大寫（GitHub Pages 區分大小寫）。
+- 換照片時沿用同一個檔名直接覆蓋，就不用改 JSON。
+- 放好後執行 `node tests/validate-data.mjs`，路徑錯誤或檔案不存在會列出來。
 
 ---
 
@@ -137,7 +161,7 @@ python -m http.server 8000
 
 ### 站點 `data/site.json`
 
-`brandName`（固定「蕭愷物理」）、`tagline`、`logo`（業主授權素材路徑，`null` 使用文字品牌）、`previewMode`、`trialUrl`（首頁「免費試聽」，未設定時連到試聽說明）、`socialLinks.{line,instagram,youtube}`、`contact.{email,phone,consultUrl,registerUrl}`、`legalInfo`、`resources[]`（學習資源，`url` 為 `null` 時顯示「即將提供」）。
+`brandName`（固定「蕭鎧物理x蕭騏地科」）、`tagline`、`logo`（業主授權素材路徑，`null` 使用文字品牌）、`previewMode`、`trialUrl`（首頁「免費試聽」，未設定時連到試聽說明）、`socialLinks.{line,instagram,youtube}`、`contact.{email,phone,consultUrl,registerUrl}`、`legalInfo`、`resources[]`（學習資源，`url` 為 `null` 時顯示「即將提供」）。
 
 ### 榮譽榜 `data/honors.json`
 
@@ -257,11 +281,11 @@ BASE_URL=http://127.0.0.1:8765/<專案資料夾名稱>/ node tests/e2e-cdp.mjs
 
 ## 上線前待業主確認事項
 
-- [ ] 教師正式姓名與拼寫（目前暫錄：蕭愷、蕭騏、吳敵、張好、郭懿），確認後將 `nameConfirmed` 設為 `true`
-- [ ] 教師授權照片、簡介、已核實學經歷與教學特色
+- [ ] 教師正式姓名與拼寫（目前暫錄：蕭鎧（物理＋地科）、吳敵、張好、郭懿），確認後將 `nameConfirmed` 設為 `true`
+- [ ] 教師授權照片（蕭鎧已提供，但只有 150×150，建議換 600×600 以上）、簡介、已核實學經歷與教學特色
 - [ ] 品牌 Logo 授權素材（填入 `site.json` 的 `logo`）
 - [ ] 正式課程內容、價格、時數、觀看期限、教材，並移除所有「展示範例」商品
-- [ ] 試聽、外部報名、官方諮詢連結；LINE／IG／YouTube 社群連結
+- [ ] 試聽、外部報名連結；Instagram（LINE@、YouTube、課程回饋單已設定）
 - [ ] 教材配送、付款方式、退費規則等政策（目前 FAQ 標示「待確認」）
 - [ ] 經授權且核實的榮譽榜資料
 - [ ] 以上完成後，將 `site.json` 的 `previewMode` 改為 `false`（移除展示版本提示）

@@ -50,7 +50,7 @@ export async function initTeacherDetail() {
       !teacher.nameConfirmed ? el('div', { class: 'notice', role: 'note' }, el('p', { text: '教師姓名依需求截圖暫錄，正式拼寫、照片與授權待業主確認。' })) : null,
       el('div', { class: 'btn-row', style: 'margin-top:16px' },
         teacher.trialUrl ? link(teacher.trialUrl, { class: 'btn btn--primary' }, '免費試聽') : null,
-        el('a', { class: 'btn btn--outline', href: `courses.html?subject=${teacher.subjects[0] || ''}` }, `瀏覽${subjectLabel(teacher.subjects[0]) || ''}課程`))));
+        teacher.subjects.map((s) => el('a', { class: 'btn btn--outline', href: `courses.html?subject=${s}` }, `瀏覽${subjectLabel(s)}課程`)))));
 
   const sections = el('div', { class: 'detail-sections' },
     el('section', { class: 'card detail-section', 'aria-labelledby': 't-cred' },

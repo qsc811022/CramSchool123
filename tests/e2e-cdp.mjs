@@ -289,11 +289,13 @@ await check('榮譽榜：無資料顯示成果整理中；FAQ 使用 details 並
   expect(JSON.stringify(r.cats) === JSON.stringify(['如何選課', '試聽方式', '教材配送', '觀看期限', '付款方式', '退費規則', '聯絡客服']), 'FAQ 分類錯誤');
 });
 
-await check('頁尾：未設定社群連結時不出現無效按鈕', async () => {
+await check('頁尾：社群連結有效且另開新視窗，無無效按鈕', async () => {
   await goto('index.html');
   const r = await evaluate(`[...document.querySelectorAll('a')].filter(a => !a.getAttribute('href') || a.getAttribute('href') === '#' || /^(javascript|http:)/.test(a.getAttribute('href'))).length`);
   expect(r === 0, `發現 ${r} 個無效連結`);
-  expect(await evaluate(`document.querySelector('.site-footer').textContent.includes('官方社群與聯絡方式即將公布')`), '頁尾缺少社群待公布說明');
+  const footer = await evaluate(`[...document.querySelectorAll('.site-footer a[href^="https://"]')].map(a => a.href + '|' + a.target)`);
+  expect(footer.some((s) => s.startsWith('https://www.youtube.com/@xiaokai.xiaochi|_blank')), '頁尾缺少 YouTube 連結');
+  expect(footer.some((s) => s.startsWith('https://lin.ee/r3sEMR3|_blank')), '頁尾缺少 LINE@ 連結');
 });
 
 await check('資料載入失敗時顯示提示', async () => {

@@ -1,5 +1,5 @@
 /* ==========================================================
-   蕭愷物理 — layout.css
+   蕭鎧物理x蕭騏地科 — layout.css
    版面：容器、Header、導覽、搜尋列、Footer、頁面網格
    斷點：手機 < 600px｜平板 600–1023px｜桌面 ≥ 1024px
    ========================================================== */
@@ -54,6 +54,13 @@
   white-space: nowrap;
 }
 .brand:hover { color: var(--color-navy); }
+/* 品牌名稱較長（蕭鎧物理x蕭騏地科），手機縮小字級避免與漢堡、購物袋重疊 */
+@media (max-width: 479px) {
+  .brand { font-size: 1rem; letter-spacing: 0.02em; gap: 6px; }
+}
+@media (max-width: 373px) {
+  .brand__mark { display: none; }
+}
 .brand__mark {
   flex: none;
   width: 30px;

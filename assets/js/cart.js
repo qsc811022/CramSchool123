@@ -175,7 +175,7 @@ export function reconcileCart(items, courses) {
 }
 
 /** 複製用的純文字清單（不含任何個資） */
-export function cartToText({ lines, summary }, brandName = '蕭愷物理') {
+export function cartToText({ lines, summary }, brandName = '蕭鎧物理x蕭騏地科') {
   const rows = lines.map((l, i) => {
     const title = l.course ? l.course.title : `商品 ${l.id}`;
     const price = !l.available ? '不可購買' : (l.unitPrice === null ? '洽詢' : formatPrice(l.unitPrice));

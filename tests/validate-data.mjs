@@ -19,7 +19,7 @@ const [site, teachers, courses, honors, faq] = await Promise.all(['site', 'teach
 
 // site.json
 if (site) {
-  if (site.brandName !== '蕭愷物理') errors.push('site.json brandName 必須是「蕭愷物理」');
+  if (site.brandName !== '蕭鎧物理x蕭騏地科') errors.push('site.json brandName 必須是「蕭鎧物理x蕭騏地科」');
   for (const [k, v] of Object.entries(site.socialLinks || {})) if (v !== null && !safeExternalUrl(v)) errors.push(`site.socialLinks.${k} 必須是 https 網址或 null`);
   for (const k of ['consultUrl', 'registerUrl']) { const v = site.contact && site.contact[k]; if (v && !safeExternalUrl(v)) errors.push(`site.contact.${k} 必須是 https 網址或 null`); }
   if (site.logo && !(await exists(site.logo))) errors.push(`site.logo 檔案不存在：${site.logo}`);

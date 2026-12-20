@@ -16,7 +16,7 @@ import { initTeachersPage, createTeacherMini } from './teachers.js';
 import { initTeacherDetail } from './teacher-detail.js';
 import { sortCourses } from './sort.js';
 
-const BRAND = '蕭愷物理';
+const BRAND = '蕭鎧物理x蕭騏地科';
 
 /** 五個主選單 */
 const NAV_ITEMS = [
